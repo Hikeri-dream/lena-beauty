@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lena Atelier — makijaż i fryzury</title>
+    <meta
+      name="description"
+      data-i18n="meta.description"
+      content="Makijaż i fryzury na ślub, sesję i wieczór. Spokojny glam, precyzyjna forma. Rezerwacja przez Instagram i WhatsApp. Warszawa."
+    />
+    <meta name="theme-color" content="#1A1613" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect fill='%231A1613' width='32' height='32'/><text x='16' y='22' text-anchor='middle' font-size='13' font-family='Georgia' fill='%23F3ECE3'>L</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <p class="preloader__mark">Lena</p>
+      <span class="preloader__bar"></span>
+    </div>
+
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Do treści</a>
+
+    <header class="header" id="site-header">
+      <div class="header__inner">
+        <a class="wordmark" href="#top">Lena</a>
+
+        <nav class="nav" id="site-nav" aria-label="Main">
+          <a href="#about" data-i18n="nav.about">O mnie</a>
+          <a href="#services" data-i18n="nav.services">Usługi</a>
+          <a href="#work" data-i18n="nav.work">Prace</a>
+          <a href="#book" data-i18n="nav.contact">Kontakt</a>
+        </nav>
+
+        <div class="header__tools">
+          <div class="lang" role="group" aria-label="Language">
+            <button type="button" class="lang__btn is-active" data-set-lang="pl" aria-pressed="true">PL</button>
+            <span aria-hidden="true">/</span>
+            <button type="button" class="lang__btn" data-set-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a class="btn btn--line btn--header" href="#book" data-i18n="cta.book">Rezerwacja</a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-aria="a11y.menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" data-hero>
+        <div class="hero__media" aria-hidden="true">
+          <figure class="hero__slide is-active" data-slide="0">
+            <img src="images/hero-01.jpg" alt="" width="1600" height="2200" fetchpriority="high" />
+          </figure>
+          <figure class="hero__slide" data-slide="1">
+            <img src="images/hero-02.jpg" alt="" width="1600" height="2200" />
+          </figure>
+          <figure class="hero__slide" data-slide="2">
+            <img src="images/hero-03.jpg" alt="" width="1600" height="2200" />
+          </figure>
+        </div>
+
+        <div class="hero__veil"></div>
+
+        <div class="hero__copy">
+          <p class="kicker" data-i18n="hero.kicker">Beauty artist · Warszawa</p>
+          <h1 data-i18n="hero.title">Makijaż i fryzury na każdą okazję</h1>
+          <p class="hero__lead" data-i18n="hero.lead">
+            Spokojny glam, precyzyjna fryzura, światło które lubi skórę. Na ślub, sesję, urodziny i wieczór — tak, żebyś w lustrze była sobą.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#book" data-i18n="cta.book">Rezerwacja</a>
+            <a class="btn btn--ghost" href="#work" data-i18n="cta.work">Zobacz prace</a>
+          </div>
+        </div>
+
+        <div class="hero__meta">
+          <p class="hero__counter"><span data-hero-index>01</span><i></i><span>03</span></p>
+          <p class="hero__social">
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://wa.me/48500111222" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          </p>
+        </div>
+
+        <a class="scroll-cue" href="#about">
+          <span data-i18n="hero.scroll">scroll</span>
+          <i></i>
+        </a>
+      </section>
+
+      <section class="about reveal" id="about">
+        <p class="section-label" data-i18n="about.label">About</p>
+        <div class="about__grid">
+          <figure class="about__portrait">
+            <img
+              src="images/about-portrait.jpg"
+              alt=""
+              data-i18n-alt="alt.portrait"
+              width="900"
+              height="1200"
+              loading="lazy"
+            />
+            <figcaption data-i18n="about.caption">Lena · beauty artist</figcaption>
+          </figure>
+          <div class="about__story">
+            <h2 data-i18n="about.title">Żadnej maski.</h2>
+            <p data-i18n="about.p1">
+              Pracuję z makijażem i włosami jako z jedną całością: najpierw twarz i charakter, potem światło, forma i kolor. Bez pośpiechu i „jak u wszystkich”.
+            </p>
+            <p data-i18n="about.p2">
+              Pracownia jest cicha, światło ustawione, pędzle dobrane tak, by skóra wyglądała żywo, a fryzura — jakbyś urodziła się z nią.
+            </p>
+          </div>
+          <figure class="about__studio">
+            <img
+              src="images/about-studio.jpg"
+              alt=""
+              data-i18n-alt="alt.studio"
+              width="900"
+              height="700"
+              loading="lazy"
+            />
+            <figcaption data-i18n="about.studio">Pracownia · Warszawa</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Beauty</span><span>Hair</span><span>Makeup</span><span>Bridal</span><span>Editorial</span><span>Events</span><span>Soft glam</span>
+          <span>Beauty</span><span>Hair</span><span>Makeup</span><span>Bridal</span><span>Editorial</span><span>Events</span><span>Soft glam</span>
+        </div>
+      </div>
+
+      <section class="services reveal" id="services">
+        <div class="services__head">
+          <p class="section-label section-label--light" data-i18n="services.label">Services</p>
+          <h2 data-i18n="services.title">Co składamy</h2>
+        </div>
+        <div class="tiles">
+          <a class="tile tile--tall" href="#book">
+            <img src="images/service-hair.jpg" alt="" data-i18n-alt="alt.hair" width="900" height="1200" loading="lazy" />
+            <div class="tile__body">
+              <span>01</span>
+              <h3 data-i18n="services.hair">Fryzury</h3>
+              <p data-i18n="services.hairDesc">Fale, gładkie formy, upięcia — pod twarz i okazję.</p>
+            </div>
+          </a>
+          <a class="tile" href="#book">
+            <img src="images/service-makeup.jpg" alt="" data-i18n-alt="alt.makeup" width="900" height="800" loading="lazy" />
+            <div class="tile__body">
+              <span>02</span>
+              <h3 data-i18n="services.makeup">Makijaż</h3>
+              <p data-i18n="services.makeupDesc">Soft glam i wieczór: skóra, która oddycha.</p>
+            </div>
+          </a>
+          <a class="tile" href="#book">
+            <img src="images/service-bridal.jpg" alt="" data-i18n-alt="alt.bridal" width="900" height="800" loading="lazy" />
+            <div class="tile__body">
+              <span>03</span>
+              <h3 data-i18n="services.bridal">Obrazy ślubne</h3>
+              <p data-i18n="services.bridalDesc">Próba, spokojny rytm dnia, jeden spójny obraz.</p>
+            </div>
+          </a>
+          <a class="tile tile--wide" href="#book">
+            <img src="images/service-evening.jpg" alt="" data-i18n-alt="alt.evening" width="1400" height="800" loading="lazy" />
+            <div class="tile__body">
+              <span>04</span>
+              <h3 data-i18n="services.evening">Wieczorne obrazy</h3>
+              <p data-i18n="services.eveningDesc">Światło, kamera, długa kolacja. Obraz, który trwa.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="quote" aria-label="Manifesto">
+        <img class="quote__bg" src="images/quote.jpg" alt="" data-i18n-alt="alt.quote" width="1800" height="1200" loading="lazy" />
+        <blockquote>
+          <p data-i18n="quote.text">Najpiękniejszy obraz to ten, w którym odnajdujesz siebie.</p>
+        </blockquote>
+      </section>
+
+      <section class="work reveal" id="work">
+        <div class="work__head">
+          <p class="section-label" data-i18n="work.label">Selected work</p>
+          <h2 data-i18n="work.title">Cisza w kadrze</h2>
+        </div>
+        <div class="editorial">
+          <figure class="editorial__hero">
+            <img src="images/work-01.jpg" alt="" data-i18n-alt="alt.work1" width="1200" height="1600" loading="lazy" />
+            <figcaption>
+              <span>01</span>
+              <b data-i18n="work.c1">Soft glam · natural light</b>
+            </figcaption>
+          </figure>
+          <figure class="editorial__side">
+            <img src="images/work-02.jpg" alt="" data-i18n-alt="alt.work2" width="900" height="800" loading="lazy" />
+            <figcaption>
+              <span>02</span>
+              <b data-i18n="work.c2">Hair · quiet waves</b>
+            </figcaption>
+          </figure>
+          <figure class="editorial__side">
+            <img src="images/work-03.jpg" alt="" data-i18n-alt="alt.work3" width="900" height="800" loading="lazy" />
+            <figcaption>
+              <span>03</span>
+              <b data-i18n="work.c3">Evening · warm skin</b>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="reel reveal" id="reel">
+        <img class="reel__bg" src="images/hero-02.jpg" alt="" width="1600" height="2200" loading="lazy" />
+        <div class="reel__inner">
+          <p class="section-label section-label--light" data-i18n="reel.label">Showreel</p>
+          <h2 data-i18n="reel.title">Kilka kadrów, jeden rytm</h2>
+          <button class="play" type="button" data-open-reel>
+            <i></i>
+            <span data-i18n="reel.play">Odtwórz</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="book reveal" id="book">
+        <p class="section-label" data-i18n="book.label">Booking</p>
+        <h2 data-i18n="book.title">Gotowa na spotkanie?</h2>
+        <p class="book__lead" data-i18n="book.lead">
+          Napisz na Instagramie albo WhatsApp — dobierzemy datę, nastrój i dokładny obraz.
+        </p>
+        <div class="book__actions">
+          <a class="btn btn--solid" href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a class="btn btn--line" href="https://wa.me/48500111222" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+        <p class="book__place" data-i18n="book.place">Warszawa · prywatna pracownia</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__name">Lena Atelier</p>
+      <p data-i18n="footer.city">Warszawa</p>
+      <p>© 2026</p>
+    </footer>
+
+    <div class="modal" id="reel-modal" hidden>
+      <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="reel-title">
+        <button class="modal__close" type="button" data-close-reel data-i18n-aria="a11y.close">×</button>
+        <h2 id="reel-title" class="visually-hidden" data-i18n="reel.title">Kilka kadrów, jeden rytm</h2>
+        <div class="sequence" data-sequence>
+          <img src="images/hero-01.jpg" alt="" />
+          <img src="images/work-01.jpg" alt="" />
+          <img src="images/service-makeup.jpg" alt="" />
+          <img src="images/hero-03.jpg" alt="" />
+          <img src="images/work-03.jpg" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
