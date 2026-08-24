@@ -40,9 +40,12 @@
       "quote.text": "Najpiękniejszy obraz to ten, w którym odnajdujesz siebie.",
       "work.label": "Selected work",
       "work.title": "Cisza w kadrze",
-      "work.c1": "Soft glam · natural light",
+      "work.c1": "Soft glam · warm light",
       "work.c2": "Hair · quiet waves",
-      "work.c3": "Evening · warm skin",
+      "work.c3": "Eyes · evening line",
+      "work.c4": "Bridal · pearl light",
+      "work.c5": "Lips · soft gloss",
+      "work.c6": "Studio · in the making",
       "reel.label": "Showreel",
       "reel.title": "Kilka kadrów, jeden rytm",
       "reel.play": "Odtwórz",
@@ -61,7 +64,10 @@
       "alt.quote": "Nastrojowy kadr beauty",
       "alt.work1": "Portret z naturalnym makijażem",
       "alt.work2": "Fale i tekstura włosów",
-      "alt.work3": "Wieczorowy makijaż w zbliżeniu",
+      "alt.work3": "Makijaż oka w zbliżeniu",
+      "alt.work4": "Ślubny makijaż z perłami",
+      "alt.work5": "Usta z miękkim połyskiem",
+      "alt.work6": "Artystka podczas pracy w studiu",
     },
     en: {
       "meta.title": "Lena Atelier — makeup and hair",
@@ -103,9 +109,12 @@
       "quote.text": "The most beautiful look is the one in which you find yourself.",
       "work.label": "Selected work",
       "work.title": "Silence in the frame",
-      "work.c1": "Soft glam · natural light",
+      "work.c1": "Soft glam · warm light",
       "work.c2": "Hair · quiet waves",
-      "work.c3": "Evening · warm skin",
+      "work.c3": "Eyes · evening line",
+      "work.c4": "Bridal · pearl light",
+      "work.c5": "Lips · soft gloss",
+      "work.c6": "Studio · in the making",
       "reel.label": "Showreel",
       "reel.title": "A few frames, one rhythm",
       "reel.play": "Play",
@@ -123,7 +132,10 @@
       "alt.quote": "Moody beauty still",
       "alt.work1": "Portrait with natural makeup",
       "alt.work2": "Waves and hair texture",
-      "alt.work3": "Evening makeup close-up",
+      "alt.work3": "Evening eye makeup close-up",
+      "alt.work4": "Bridal makeup with pearls",
+      "alt.work5": "Soft glossy lips",
+      "alt.work6": "Artist at work in the studio",
     },
   };
 
@@ -199,6 +211,8 @@
 
   const slides = [...document.querySelectorAll(".hero__slide")];
   const indexEl = document.querySelector("[data-hero-index]");
+  const totalEl = document.querySelector("[data-hero-total]");
+  if (totalEl) totalEl.textContent = String(slides.length).padStart(2, "0");
   let slide = 0;
   if (slides.length > 1 && !reduceMotion) {
     setInterval(() => {
@@ -208,6 +222,13 @@
       if (indexEl) indexEl.textContent = String(slide + 1).padStart(2, "0");
     }, 5200);
   }
+
+  document.querySelectorAll("img").forEach((img) => {
+    img.addEventListener("error", () => {
+      img.style.visibility = "hidden";
+      console.warn("Missing image:", img.getAttribute("src"));
+    });
+  });
 
   if (!reduceMotion) {
     const observer = new IntersectionObserver(
